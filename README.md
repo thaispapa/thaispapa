@@ -2,8 +2,6 @@
 
 🎓 I'm an undergraduate student at the Instituto Federal de Educação, Ciência e Tecnologia do Ceará, majoring in Computer Engineering.
 
-💻 Junior SOC Analyst.
-
-💡 Currently studying pentesting.
+💻 SOC Analyst.
 
 ![](typing.gif)
